@@ -1,0 +1,7 @@
+environment:
+  primary_ip: 192.168.1.99
+  wan_interface: port1
+  lan_interface: port2
+  lan_subnet: 192.168.1.0/24
+  model: FortiGate-60F
+  firmware: 7.6.0
